@@ -1,0 +1,218 @@
+[INFO   ] Logger: Record log in /storage/emulated/0/GAZA/.kivy/logs/kivy_25-08-14_8.txt
+[INFO   ] Kivy: v2.3.1
+[INFO   ] Kivy: Installed at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/lib/python3.13/site-packages/kivy/__init__.py"
+[INFO   ] Python: v3.13.2 (main, Apr 27 2025, 04:34:27) [GCC 11.4.0]
+[INFO   ] Python: Interpreter at "/data/user/0/ru.iiec.pydroid3/files/aarch64-linux-android/bin/python3"
+[INFO   ] Logger: Purge log fired. Processing...
+[INFO   ] Logger: Purge finished!
+[INFO   ] Audio: Providers: audio_sdl2 (audio_android, audio_ffpyplayer ignored)
+[INFO   ] Factory: 195 symbols loaded
+[INFO   ] Image: Providers: img_tex, img_dds, img_sdl2 (img_pil, img_ffpyplayer ignored)
+[INFO   ] Text: Provider: sdl2
+[INFO   ] Window: Provider: sdl2
+[INFO   ] GL: Using the "OpenGL ES 2" graphics system
+[INFO   ] GL: Backend used <sdl2>
+[INFO   ] GL: OpenGL version <b'OpenGL ES 3.2 v1.r38p1-01bet0-mbs2v41_0.b9e42ffa6bf354232ad5ee190bbadf16'>
+[INFO   ] GL: OpenGL vendor <b'ARM'>
+[INFO   ] GL: OpenGL renderer <b'Mali-G72'>
+[INFO   ] GL: OpenGL parsed version: 3, 2
+[INFO   ] GL: Texture max size <16383>
+[INFO   ] GL: Texture max units <16>
+[INFO   ] Window: auto add sdl2 input provider
+[INFO   ] Window: virtual keyboard not allowed, single mode, not docked
+[DEBUG  ] text: 🛡️ انبطح قرب جدار داخلي، غطِّ رأسك، وانتظر حتى انقضاء الخطر.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['🛡️ انبطح قرب جدار داخلي، غطِّ رأسك، وانتظر حتى انقضاء الخطر.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83d%5C%5Cudee1%5C%5Cufe0f%20%5C%5Cu0627%5C%5Cu0646%5C%5Cu0628%5C%5Cu0637%5C%5Cu062d%20%5C%5Cu0642%5C%5Cu0631%5C%5Cu0628%20%5C%5Cu062c%5C%5Cu062f%5C%5Cu0627%5C%5Cu0631%20%5C%5Cu062f%5C%5Cu0627%5C%5Cu062e%5C%5Cu0644%5C%5Cu064a%5C%5Cu060c%20%5C%5Cu063a%5C%5Cu0637%5C%5Cu0651%5C%5Cu0650%20%5C%5Cu0631%5C%5Cu0623%5C%5Cu0633%5C%5Cu0643%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0627%5C%5Cu0646%5C%5Cu062a%5C%5Cu0638%5C%5Cu0631%20%5C%5Cu062d%5C%5Cu062a%5C%5Cu0649%20%5C%5Cu0627%5C%5Cu0646%5C%5Cu0642%5C%5Cu0636%5C%5Cu0627%5C%5Cu0621%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu062e%5C%5Cu0637%5C%5Cu0631.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '711'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/قصف.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/قصف.mp3
+[DEBUG  ] text: 🔥 اغادر المكان إن أمكن عبر طريق آمن، وإن لم تستطع فتجه إلى منطقة بعيدة عن الدخان.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['🔥 اغادر المكان إن أمكن عبر طريق آمن، وإن لم تستطع فتجه إلى منطقة بعيدة عن الدخان.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83d%5C%5Cudd25%20%5C%5Cu0627%5C%5Cu063a%5C%5Cu0627%5C%5Cu062f%5C%5Cu0631%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0643%5C%5Cu0627%5C%5Cu0646%20%5C%5Cu0625%5C%5Cu0646%20%5C%5Cu0623%5C%5Cu0645%5C%5Cu0643%5C%5Cu0646%20%5C%5Cu0639%5C%5Cu0628%5C%5Cu0631%20%5C%5Cu0637%5C%5Cu0631%5C%5Cu064a%5C%5Cu0642%20%5C%5Cu0622%5C%5Cu0645%5C%5Cu0646%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0625%5C%5Cu0646%20%5C%5Cu0644%5C%5Cu0645%20%5C%5Cu062a%5C%5Cu0633%5C%5Cu062a%5C%5Cu0637%5C%5Cu0639%20%5C%5Cu0641%5C%5Cu062a%5C%5Cu062c%5C%5Cu0647%20%5C%5Cu0625%5C%5Cu0644%5C%5Cu0649%20%5C%5Cu0645%5C%5Cu0646%5C%5Cu0637%5C%5Cu0642%5C%5Cu0629%20%5C%5Cu0628%5C%5Cu0639%5C%5Cu064a%5C%5Cu062f%5C%5Cu0629%20%5C%5Cu0639%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu062f%5C%5Cu062e%5C%5Cu0627%5C%5Cu0646.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '894'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/حريق.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/حريق.mp3
+[DEBUG  ] text: 🩹 اضغط على مكان النزيف بقوة حتى يتوقف الدم، وارفَع الطرف إن أمكن.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['🩹 اضغط على مكان النزيف بقوة حتى يتوقف الدم، وارفَع الطرف إن أمكن.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83e%5C%5Cude79%20%5C%5Cu0627%5C%5Cu0636%5C%5Cu063a%5C%5Cu0637%20%5C%5Cu0639%5C%5Cu0644%5C%5Cu0649%20%5C%5Cu0645%5C%5Cu0643%5C%5Cu0627%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0646%5C%5Cu0632%5C%5Cu064a%5C%5Cu0641%20%5C%5Cu0628%5C%5Cu0642%5C%5Cu0648%5C%5Cu0629%20%5C%5Cu062d%5C%5Cu062a%5C%5Cu0649%20%5C%5Cu064a%5C%5Cu062a%5C%5Cu0648%5C%5Cu0642%5C%5Cu0641%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu062f%5C%5Cu0645%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0627%5C%5Cu0631%5C%5Cu0641%5C%5Cu064e%5C%5Cu0639%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0637%5C%5Cu0631%5C%5Cu0641%20%5C%5Cu0625%5C%5Cu0646%20%5C%5Cu0623%5C%5Cu0645%5C%5Cu0643%5C%5Cu0646.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '750'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/نزيف.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/نزيف.mp3
+[DEBUG  ] text: ⛑️ أوقف النزيف بالضغط المباشر، وثبّت المصاب، واطلب المساعدة عند الإمكان.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['⛑️ أوقف النزيف بالضغط المباشر، وثبّت المصاب، واطلب المساعدة عند الإمكان.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cu26d1%5C%5Cufe0f%20%5C%5Cu0623%5C%5Cu0648%5C%5Cu0642%5C%5Cu0641%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0646%5C%5Cu0632%5C%5Cu064a%5C%5Cu0641%20%5C%5Cu0628%5C%5Cu0627%5C%5Cu0644%5C%5Cu0636%5C%5Cu063a%5C%5Cu0637%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0628%5C%5Cu0627%5C%5Cu0634%5C%5Cu0631%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu062b%5C%5Cu0628%5C%5Cu0651%5C%5Cu062a%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0635%5C%5Cu0627%5C%5Cu0628%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0627%5C%5Cu0637%5C%5Cu0644%5C%5Cu0628%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0633%5C%5Cu0627%5C%5Cu0639%5C%5Cu062f%5C%5Cu0629%20%5C%5Cu0639%5C%5Cu0646%5C%5Cu062f%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0625%5C%5Cu0645%5C%5Cu0643%5C%5Cu0627%5C%5Cu0646.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '832'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/اسعاف.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/اسعاف.mp3
+[DEBUG  ] text: 😷 ازحف منخفضًا وتنفّس من الأسفل، وغطِّ فمك وأنفك بقماش مبلل.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['😷 ازحف منخفضًا وتنفّس من الأسفل، وغطِّ فمك وأنفك بقماش مبلل.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83d%5C%5Cude37%20%5C%5Cu0627%5C%5Cu0632%5C%5Cu062d%5C%5Cu0641%20%5C%5Cu0645%5C%5Cu0646%5C%5Cu062e%5C%5Cu0641%5C%5Cu0636%5C%5Cu064b%5C%5Cu0627%20%5C%5Cu0648%5C%5Cu062a%5C%5Cu0646%5C%5Cu0641%5C%5Cu0651%5C%5Cu0633%20%5C%5Cu0645%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0623%5C%5Cu0633%5C%5Cu0641%5C%5Cu0644%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu063a%5C%5Cu0637%5C%5Cu0651%5C%5Cu0650%20%5C%5Cu0641%5C%5Cu0645%5C%5Cu0643%20%5C%5Cu0648%5C%5Cu0623%5C%5Cu0646%5C%5Cu0641%5C%5Cu0643%20%5C%5Cu0628%5C%5Cu0642%5C%5Cu0645%5C%5Cu0627%5C%5Cu0634%20%5C%5Cu0645%5C%5Cu0628%5C%5Cu0644%5C%5Cu0644.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '711'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/دخان.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/دخان.mp3
+[DEBUG  ] text: 💧 اشرب ببطء، ووزّع الماء بالتساوي، واحفظ كمية ليوم غد.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['💧 اشرب ببطء، ووزّع الماء بالتساوي، واحفظ كمية ليوم غد.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83d%5C%5Cudca7%20%5C%5Cu0627%5C%5Cu0634%5C%5Cu0631%5C%5Cu0628%20%5C%5Cu0628%5C%5Cu0628%5C%5Cu0637%5C%5Cu0621%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0648%5C%5Cu0632%5C%5Cu0651%5C%5Cu0639%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0627%5C%5Cu0621%20%5C%5Cu0628%5C%5Cu0627%5C%5Cu0644%5C%5Cu062a%5C%5Cu0633%5C%5Cu0627%5C%5Cu0648%5C%5Cu064a%5C%5Cu060c%20%5C%5Cu0648%5C%5Cu0627%5C%5Cu062d%5C%5Cu0641%5C%5Cu0638%20%5C%5Cu0643%5C%5Cu0645%5C%5Cu064a%5C%5Cu0629%20%5C%5Cu0644%5C%5Cu064a%5C%5Cu0648%5C%5Cu0645%20%5C%5Cu063a%5C%5Cu062f.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '653'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/ماء.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/ماء.mp3
+[DEBUG  ] text: 🍞 شارك الطعام وخزّنه في مكان بارد وجاف يكفي عدة أيام.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['🍞 شارك الطعام وخزّنه في مكان بارد وجاف يكفي عدة أيام.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83c%5C%5Cudf5e%20%5C%5Cu0634%5C%5Cu0627%5C%5Cu0631%5C%5Cu0643%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0637%5C%5Cu0639%5C%5Cu0627%5C%5Cu0645%20%5C%5Cu0648%5C%5Cu062e%5C%5Cu0632%5C%5Cu0651%5C%5Cu0646%5C%5Cu0647%20%5C%5Cu0641%5C%5Cu064a%20%5C%5Cu0645%5C%5Cu0643%5C%5Cu0627%5C%5Cu0646%20%5C%5Cu0628%5C%5Cu0627%5C%5Cu0631%5C%5Cu062f%20%5C%5Cu0648%5C%5Cu062c%5C%5Cu0627%5C%5Cu0641%20%5C%5Cu064a%5C%5Cu0643%5C%5Cu0641%5C%5Cu064a%20%5C%5Cu0639%5C%5Cu062f%5C%5Cu0629%20%5C%5Cu0623%5C%5Cu064a%5C%5Cu0627%5C%5Cu0645.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '634'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/طعام.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/طعام.mp3
+[DEBUG  ] text: 🚨 ابتعد فورًا عن المكان المهدّد واحتمِ بعيدًا عن النوافذ.
+[DEBUG  ] tld: com
+[DEBUG  ] lang: ar
+[DEBUG  ] slow: False
+[DEBUG  ] lang_check: True
+[DEBUG  ] pre_processor_funcs: [<function tone_marks at 0x7b3bf42700>, <function end_of_line at 0x7b3bf43a60>, <function abbreviations at 0x7b3bf43b00>, <function word_sub at 0x7b3bf43ba0>]
+[DEBUG  ] tokenizer_func: <bound method Tokenizer.run of re.compile('(?<=\\?).|(?<=!).|(?<=？).|(?<=！).|(?<!\\.[a-z])\\. |(?<!\\.[a-z]), |(?<!\\d):|\\[|‥|،|\\]|¿|;|…|\\\n|。|：|—|，|\\)|¡|\\(|、', re.IGNORECASE) from: [<function tone_marks at 0x7b3bf43d80>, <function period_comma at 0x7b3bf43e20>, <function colon at 0x7b3bf43ec0>, <function other_punctuation at 0x7b3bf43f60>]>
+[DEBUG  ] timeout: None
+[DEBUG  ] langs: {'af': 'Afrikaans', 'am': 'Amharic', 'ar': 'Arabic', 'bg': 'Bulgarian', 'bn': 'Bengali', 'bs': 'Bosnian', 'ca': 'Catalan', 'cs': 'Czech', 'cy': 'Welsh', 'da': 'Danish', 'de': 'German', 'el': 'Greek', 'en': 'English', 'es': 'Spanish', 'et': 'Estonian', 'eu': 'Basque', 'fi': 'Finnish', 'fr': 'French', 'fr-CA': 'French (Canada)', 'gl': 'Galician', 'gu': 'Gujarati', 'ha': 'Hausa', 'hi': 'Hindi', 'hr': 'Croatian', 'hu': 'Hungarian', 'id': 'Indonesian', 'is': 'Icelandic', 'it': 'Italian', 'iw': 'Hebrew', 'ja': 'Japanese', 'jw': 'Javanese', 'km': 'Khmer', 'kn': 'Kannada', 'ko': 'Korean', 'la': 'Latin', 'lt': 'Lithuanian', 'lv': 'Latvian', 'ml': 'Malayalam', 'mr': 'Marathi', 'ms': 'Malay', 'my': 'Myanmar (Burmese)', 'ne': 'Nepali', 'nl': 'Dutch', 'no': 'Norwegian', 'pa': 'Punjabi (Gurmukhi)', 'pl': 'Polish', 'pt': 'Portuguese (Brazil)', 'pt-PT': 'Portuguese (Portugal)', 'ro': 'Romanian', 'ru': 'Russian', 'si': 'Sinhala', 'sk': 'Slovak', 'sq': 'Albanian', 'sr': 'Serbian', 'su': 'Sundanese', 'sv': 'Swedish', 'sw': 'Swahili', 'ta': 'Tamil', 'te': 'Telugu', 'th': 'Thai', 'tl': 'Filipino', 'tr': 'Turkish', 'uk': 'Ukrainian', 'ur': 'Urdu', 'vi': 'Vietnamese', 'yue': 'Cantonese', 'zh-CN': 'Chinese (Simplified)', 'zh-TW': 'Chinese (Mandarin/Taiwan)', 'zh': 'Chinese (Mandarin)'}
+[DEBUG  ] pre-processing: <function tone_marks at 0x7b3bf42700>
+[DEBUG  ] pre-processing: <function end_of_line at 0x7b3bf43a60>
+[DEBUG  ] pre-processing: <function abbreviations at 0x7b3bf43b00>
+[DEBUG  ] pre-processing: <function word_sub at 0x7b3bf43ba0>
+[DEBUG  ] text_parts: ['🚨 ابتعد فورًا عن المكان المهدّد واحتمِ بعيدًا عن النوافذ.']
+[DEBUG  ] text_parts: 1
+[DEBUG  ] data-0: f.req=%5B%5B%5B%22jQ1olc%22%2C%22%5B%5C%22%5C%5Cud83d%5C%5Cudea8%20%5C%5Cu0627%5C%5Cu0628%5C%5Cu062a%5C%5Cu0639%5C%5Cu062f%20%5C%5Cu0641%5C%5Cu0648%5C%5Cu0631%5C%5Cu064b%5C%5Cu0627%20%5C%5Cu0639%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0643%5C%5Cu0627%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0645%5C%5Cu0647%5C%5Cu062f%5C%5Cu0651%5C%5Cu062f%20%5C%5Cu0648%5C%5Cu0627%5C%5Cu062d%5C%5Cu062a%5C%5Cu0645%5C%5Cu0650%20%5C%5Cu0628%5C%5Cu0639%5C%5Cu064a%5C%5Cu062f%5C%5Cu064b%5C%5Cu0627%20%5C%5Cu0639%5C%5Cu0646%20%5C%5Cu0627%5C%5Cu0644%5C%5Cu0646%5C%5Cu0648%5C%5Cu0627%5C%5Cu0641%5C%5Cu0630.%5C%22%2C%5C%22ar%5C%22%2Cnull%2C%5C%22null%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&
+[DEBUG  ] Starting new HTTPS connection (1): translate.google.com:443
+[DEBUG  ] https://translate.google.com:443 "POST /_/TranslateWebserverUi/data/batchexecute HTTP/1.1" 200 None
+[DEBUG  ] headers-0: {'Referer': 'http://translate.google.com/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/47.0.2526.106 Safari/537.36', 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8', 'Content-Length': '686'}
+[DEBUG  ] url-0: https://translate.google.com/_/TranslateWebserverUi/data/batchexecute
+[DEBUG  ] status-0: 200
+[DEBUG  ] part-0 written to <_io.BufferedWriter name='audio/خطر.mp3'>
+[DEBUG  ] part-0 created
+[DEBUG  ] Saved to audio/خطر.mp3
+[INFO   ] GL: NPOT texture support is available
+[WARNING] Base: Unknown <android> provider
+[INFO   ] Base: Start application main loop
+[INFO   ] Base: Leaving application in progress...
