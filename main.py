@@ -5,6 +5,8 @@
 
 import os, sys, time, socket
 import openai
+import arabic_reshaper
+from bidi.algorithm import get_display
 from kivy.app import App
 from kivy.uix.boxlayout import BoxLayout
 from kivy.uix.gridlayout import GridLayout
@@ -57,6 +59,12 @@ def is_connected(host="8.8.8.8", port=53, timeout=2):
         return True
     except:
         return False
+
+# دالة لمعالجة النص العربي
+def process_arabic_text(text):
+    reshaped_text = arabic_reshaper.reshape(text)
+    bidi_text = get_display(reshaped_text)
+    return bidi_text
 
 class GuideAvatar(Widget):
     def __init__(self, **kwargs):
@@ -130,9 +138,11 @@ class ChatScreen(BoxLayout):
 
         # شريط الإدخال
         input_bar = BoxLayout(size_hint_y=None, height=dp(70), spacing=8)
-        self.input = TextInput(hint_text="اكتب موقفك هنا...", font_name=FONT_NAME,
+        processed_hint = process_arabic_text("اكتب موقفك هنا...")
+        self.input = TextInput(hint_text=processed_hint, font_name=FONT_NAME,
                                multiline=False, halign="right")
-        send_btn = Button(text="إرسال", size_hint_x=None, width=dp(100),
+        processed_send = process_arabic_text("إرسال")
+        send_btn = Button(text=processed_send, size_hint_x=None, width=dp(100),
                           background_color=(0.1,0.5,0.9,1), font_name=FONT_NAME)
         send_btn.bind(on_release=self.on_send)
         input_bar.add_widget(self.input)
@@ -143,7 +153,8 @@ class ChatScreen(BoxLayout):
             "🤝 مرحباً — أنا مرشدك للنجاة.\nتحدث معي بالعربية أو الإنجليزية."), 0.3)
 
     def add_user_message(self, text):
-        lbl = Label(text=text, size_hint_y=None, halign="right", valign="middle",
+        processed_text = process_arabic_text(text)
+        lbl = Label(text=processed_text, size_hint_y=None, halign="right", valign="middle",
                     text_size=(Window.width*0.68, None), font_name=FONT_NAME)
         lbl.color = (0,0,0,1)
         lbl.bind(texture_size=lambda inst, val: setattr(lbl, 'height', lbl.texture_size[1] + dp(12)))
@@ -151,7 +162,8 @@ class ChatScreen(BoxLayout):
         Clock.schedule_once(lambda dt: self.scroll_to_end(), 0.05)
 
     def add_bot_message(self, text):
-        lbl = Label(text=text, size_hint_y=None, halign="right", valign="middle",
+        processed_text = process_arabic_text(text)
+        lbl = Label(text=processed_text, size_hint_y=None, halign="right", valign="middle",
                     text_size=(Window.width*0.68, None), font_name=FONT_NAME)
         lbl.color = (0,0,0,1)
         lbl.bind(texture_size=lambda inst, val: setattr(lbl, 'height', lbl.texture_size[1] + dp(12)))
